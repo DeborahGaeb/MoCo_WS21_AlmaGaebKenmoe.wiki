@@ -17,28 +17,23 @@ Ich weiß, dass ich fertig bin, wenn in meinen Weekly und Daily Logs Termine, To
 Als ein User möchte ich, um einen Tracker erstellen und dabei die Wahl zwischen einem bool'schen Tracker, einem nominellen Tracker und einen Stufentracker haben. Der Tracker soll einen Namen bekommen.  
 
 **Accectance Criteria**
-Ich weiß, dass ich fertig bin, wenn ich einen fertigen Tracker in der Übersicht sehen. 
+Ich weiß, dass ich fertig bin, wenn ich einen fertigen Tracker in der Übersicht sehen kann. 
 
 
-
-### Story: Ein neue  <ID>
+### Story: Ein neue Aufgabe/ Notiz/ ToDo Punkt erstellen <03>
 **User Story**
-Als ein <User Role>
-möchte ich
-, um <Aufgabe > zu erledigen
+Als ein User möchte ich eine Aufgabe/ Notiz oder einen Todo Punkt erstellen, um meinen Tag zu planen oder eine Notiz zu erstellen. 
 
 **Accectance Criteria**
-Ich weiß, dass ich fertig bin, wenn
+Ich weiß, dass ich fertig bin, wenn die Notiz/ der Todo Punkt oder der Termin erstellt wurde und unterschieden werden.
 
 
-### Story: <Story Name> <ID>
+### Story: ein Tracker ausfüllen <04>
 **User Story**
-Als ein <User Role>
-möchte ich
-, um <Aufgabe > zu erledigen
+Als ein User möchte ich tracken, ob ich eine Tätigkeit gemacht habe, wie lange ich diese gemacht haben oder welchen Zustand eine Aktivität hatte, um am Ende des Monats eine Übersicht zu bekommen zur Reflexion zu bekommen. 
 
 **Accectance Criteria**
-Ich weiß, dass ich fertig bin, wenn
+Ich weiß, dass ich fertig bin, wenn sich der wert von false zu true umgestellt wurde, die Zahl oder Zustand gespeichert werden 
 
 
 ### Story: <Story Name> <ID>
