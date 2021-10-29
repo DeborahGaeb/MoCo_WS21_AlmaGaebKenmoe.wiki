@@ -32,5 +32,25 @@ Diese Tracker werden häufig ein Monatssetup geschrieben
 
 Weitere Tracker sind Film oder Bücher Tracker bei dem getrackt wird was man gelesen hat oder gesehen hat. 
 
+# Aufbau des Bullet Journal
+
+Das Bullet Journal hat an für sich keinen spezifischen Aufbau, da das Bullet Journal maximal individualisierbar sein. Jedoch wird von Ryder Carroll der Aufbau wie optimal sein sollte. 
+* Key, Übersicht über die eigenen Kürzel/ Zeichen, wie wird ein Aufgabe, ein Termin oder ein Notiz dargestellt/ begonnen. 
+* Jahresübersicht: Ein Kalender über alle Monate auf einer Seite. Nur die Daten und Monatsnamen ohne Platz für Termine 
+* Futur Log: Ein Übersicht über die Nächsten 6 - 12 Monate mit Platz für Terminnotizen
+* Geistiger Fundes und Ziele: Im Geistigen Fundes wird festgehalten: 
+> * was ich grade mache 
+> * was ich machen sollte
+> * was ich gerne machen würde
+* Ziel Seite/ meine langfristigen Ziele 
+* Jahren Tracker, Urlaubsplaner Reisewünsche/ Gelesene Büche/ Gesehene Filme/ Gespielte Spiele/ Backlog Spiele
+* Erste Monatslog
+* Monatstracker 
+* Andere Collection Dankbarkeit/ One Line a Day 
+* Weekly Logs Daily Logs
+* Nächster Monatslog
+
+
+
 
 
