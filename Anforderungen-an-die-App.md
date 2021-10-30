@@ -33,10 +33,10 @@ Ich weiß, dass ich fertig bin, wenn die Notiz/ der Todo Punkt oder der Termin e
 Als ein User möchte ich tracken, ob ich eine Tätigkeit gemacht habe, wie lange ich diese gemacht haben oder welchen Zustand eine Aktivität hatte, um am Ende des Monats eine Übersicht zu bekommen zur Reflexion zu bekommen. 
 
 **Accectance Criteria**
-Ich weiß, dass ich fertig bin, wenn sich der wert von false zu true umgestellt wurde, die Zahl oder Zustand gespeichert werden 
+Ich weiß, dass ich fertig bin, wenn sich der wert von false zu true umgestellt wurde, die Zahl oder Zustand gespeichert.
 
 
-### Story: <Story Name> <ID>
+### Story:  <05>
 **User Story**
 Als ein <User Role>
 möchte ich
