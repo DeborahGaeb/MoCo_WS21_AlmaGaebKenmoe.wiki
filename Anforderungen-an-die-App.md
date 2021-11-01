@@ -35,12 +35,10 @@ Als ein User möchte ich tracken, ob ich eine Tätigkeit gemacht habe, wie lange
 **Accectance Criteria**
 Ich weiß, dass ich fertig bin, wenn sich der Wert von false zu true umgestellt wurde, die Zahl oder Zustand gespeichert.
 
-
+## Qualitative Anforderungen
 ### 5. Story:  
 **User Story**
-Als ein <User Role>
-möchte ich
-, um <Aufgabe > zu erledigen
+Als ein User möchte ich, um <Aufgabe > zu erledigen
 
 **Accectance Criteria**
 Ich weiß, dass ich fertig bin, wenn
@@ -55,14 +53,12 @@ möchte ich
 **Accectance Criteria**
 Ich weiß, dass ich fertig bin, wenn
 
-
-### Story: <Story Name> <ID>
+## Technische Anforderungen
+### Story: 1. Smartphone Anwendung
 **User Story**
-Als ein <User Role>
-möchte ich
-, um <Aufgabe > zu erledigen
+Als ein User, möchte die Anwendung auf meinem Android Phone nutzen, um mein Leben zu planen
 
 **Accectance Criteria**
-Ich weiß, dass ich fertig bin, wenn
+Ich weiß, dass ich fertig bin, wenn die Anwendung 
 
 
