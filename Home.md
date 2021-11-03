@@ -1,6 +1,6 @@
 **TH Köln**
 
-**Mobil Computing**
+**Mobile Computing**
 
 **Wintersemester 2021/22**
 
