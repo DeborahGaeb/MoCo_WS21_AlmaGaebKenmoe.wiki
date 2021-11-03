@@ -1,4 +1,4 @@
-Das Bullet Journal ist eine Methode zum Self-Management von dem US- Designer Ryder Carroll. Zur Planung und Strukturierung des eigenen Lebens und Erfüllung von Wünschen und langfristigen Zielen. Das Bullet Journal im klassischen Sinne ein Notizbuch in dem Termine, ToDos und Notizen, sowie Übersichten über verschiedene für persönlich wichtige Themen. 
+Das Bullet Journal ist eine Methode zum Self-Management von dem US- Designer Ryder Carroll. Zur Planung und Strukturierung des eigenen Lebens und Erfüllung von Wünschen und langfristigen Zielen. Das Bullet Journal im klassischen Sinne ist ein Notizbuch in dem Termine,ToDos, Notizen sowie Übersichten über verschiedene für persönlich wichtige Themen. 
 
 Ein Bullet Journal besteht aus Collections. Unter Collections wird beim Bullet Journal eine Sammlung von Seiten zu einem bestimmten Thema. Dieses Thema kann sein eine grobe Übersicht über den Monat sein, eine Übersicht über alle gelesenen Bücher, gesehenen Filme oder Filme und Bücher die man lesen und sehen will. 
 
