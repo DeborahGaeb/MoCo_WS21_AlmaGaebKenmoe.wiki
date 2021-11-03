@@ -6,7 +6,7 @@ Wir haben uns dazu entschieden, dass wir unsere Anforderungen als User Stories z
 
 ### 1. Story: Einen Key erstellen
 **User Story**
-Als ein User möchte ich in meiner App ein Key erstellen um Aufgaben, ToDos und Notizen optisch von einandern zu Trennen und im täglichen Gebrauch diese verschiedenen Punkte unterscheiden zu können.
+Als ein User möchte ich in meiner App ein Key erstellen um Aufgaben, ToDos und Notizen optisch von einandern zu trennen und im täglichen Gebrauch diese verschiedenen Punkte unterscheiden zu können.
 
 **Accectance Criteria**
 Ich weiß, dass ich fertig bin, wenn in meinen Weekly und Daily Logs Termine, ToDos und Notizen unterschiedlich Kennzeichen kann. 
