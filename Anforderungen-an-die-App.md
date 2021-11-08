@@ -1,6 +1,6 @@
 # Anforderungen
 
-Wir haben uns dazu entschieden, dass wir unsere Anforderungen als User Stories zu beschreiben. 
+Wir haben uns dazu entschieden, dass wir unsere Anforderungen als User Stories zu beschreiben. Durch den beschreibenden Charakter, haben User Storys den Vorteil, das die Erzählen, welche Anforderungen. 
 
 ## Funktionale Anforderung  
 
@@ -35,6 +35,7 @@ Als ein User möchte ich tracken, ob ich eine Tätigkeit gemacht habe, wie lange
 **Accectance Criteria**
 Ich weiß, dass ich fertig bin, wenn sich der Wert von false zu true umgestellt wurde, die Zahl oder Zustand gespeichert.
 
+
 ## Qualitative Anforderungen
 ### 1. Story:  
 **User Story**
@@ -44,14 +45,31 @@ Als ein User möchte ich, um <Aufgabe > zu erledigen
 Ich weiß, dass ich fertig bin, wenn
 
 
-### Story: <Story Name> <ID>
+## Anforderungen an die Usability
+### 1. Story Kernfunktion des Bullet Journal  
 **User Story**
-Als ein <User Role>
-möchte ich
-, um <Aufgabe > zu erledigen
+Als ein User möchte ich, dass die Kernfunktion des Bullet Journal beim Eintragen von Termine, Aufgaben und Notizen beibehalten werden. Sprich ich möchte beim Eintragen festlegen welche Art der Mitschrift es nicht. 
 
 **Accectance Criteria**
-Ich weiß, dass ich fertig bin, wenn
+Ich weiß, dass ich fertig bin, wenn 
+
+
+### 2. Story Tauschen zwischen der Übersichten:  
+**User Story:**
+Als ein User möchte ich, dass ich zwischen meinen Tracker, meinen Weekly Logs und Daily Logs und meinen Sonstigen Collections problemlos hin und her wechseln. 
+
+**Accectance Criteria**
+Ich weiß, dass ich fertig bin, wenn der User zwischen verschieden Collection zu wechseln. 
+
+
+### 3. Story: Individuelle Tracker  
+**User Story**
+Als ein User möchte ich, um meine Tracker individuell Einrichten können. Darunter gehören dem Tracker einen Namen geben, eine Trackerart und und die Art und Weise des Trackens, Zustand, Boulean oder andere Art. 
+
+**Accectance Criteria**
+Ich weiß, dass ich fertig bin, wenn der User für jeden Trackerwunsch, den passenden Tracker einstellen können.  
+
+
 
 ## Technische Anforderungen
 ### Story: 1. Smartphone Anwendung
