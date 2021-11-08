@@ -36,7 +36,7 @@ Als ein User möchte ich tracken, ob ich eine Tätigkeit gemacht habe, wie lange
 Ich weiß, dass ich fertig bin, wenn sich der Wert von false zu true umgestellt wurde, die Zahl oder Zustand gespeichert.
 
 ## Qualitative Anforderungen
-### 5. Story:  
+### 1. Story:  
 **User Story**
 Als ein User möchte ich, um <Aufgabe > zu erledigen
 
@@ -59,6 +59,33 @@ Ich weiß, dass ich fertig bin, wenn
 Als ein User, möchte die Anwendung auf meinem Android Phone nutzen, um mein Leben zu planen
 
 **Accectance Criteria**
+Ich weiß, dass ich fertig bin, wenn die Anwendung auf meinem Smartphone läuft
+
+
+### Story: 3. Zusammenarbeit mit internen Sensoren und externen Devices
+**User Story**
+Als ein User, möchte meine Schrittanzahl oder meinen Schlafdauer oder andere Trackingdaten, wie Trainingsdauer in meine Bullet Journal App automatisch einsehen können und dem passenden Tracker zu geordert, aber auch nur, wenn ich diesen Tracker nutze. 
+
+**Accectance Criteria**
+Ich weiß, dass ich fertig bin, wenn die Anwendung nach Einstellung eines Bewegungstracker, meine Schritte in die App reinlädt, beim Schlaftracker die Schafensdauer oder die Schlafqualität darstellt. 
+
+### Story: 4. Multi Screen
+**User Story**
+Als ein User, möchte die Anwendung auch auf dem Tablet nutzen können, da man auch mit Tablett teilweise besser schreiben kann und auch durch den Emulator auf Windows 11 zum laufen bringen kann.  
+
+**Accectance Criteria**
+Ich weiß, dass ich fertig bin, wenn die Anwendung auf dem Tablet und über den Emulator läuft und ein gutes Multi Screen. 
+
+### Story: 5. Smartphone Anwendung
+**User Story**
+Als ein User, möchte die Anwendung 
+
+**Accectance Criteria**
 Ich weiß, dass ich fertig bin, wenn die Anwendung 
 
+### Story: 6. Smartphone Anwendung
+**User Story**
+Als ein User, möchte die Anwendung 
 
+**Accectance Criteria**
+Ich weiß, dass ich fertig bin, wenn die Anwendung  
